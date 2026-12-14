@@ -9,16 +9,30 @@
 </head>
 <body>
     
+    <a class="skip-link" href="#about">Skip to content</a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a class="wordmark" href="#about" aria-label="Priyank home">P<span>.</span></a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#journey">Journey</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact" class="nav-contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+    </nav>
+    <main>
+
+    <section class="profile-section" id="about">
+        <div class="profile-container">
+            <div class="portrait-frame">
+                <img src="profile_pic.jpg" alt="Profile Photo" class="profile-pic" width="1080" height="1444">
+                <div class="portrait-caption"><span>PRIYANK</span><span>INDIA ↗</span></div>
+            </div>
+            
+            <div class="bio-text">
     <header>
         <h1>PRIYANK</h1>
         <p class="typewriter">I am a <span id="typewriter-text"></span><span class="cursor">|</span></p>
     </header>
-
-    <section class="profile-section">
-        <div class="profile-container">
-            <img src="profile_pic.jpg" alt="Profile Photo" class="profile-pic">
-            
-            <div class="bio-text">
                 <h2>About Me</h2>
                 <p>
                     Welcome to my personal profile. I believe in excelling in every field I touch. 
@@ -30,18 +44,18 @@
                 </p>
 
                 <!-- Resume Buttons -->
-                <div style="margin-top: 20px;">
-                    <a href="r1 resume.pdf" target="_blank" class="tag" style="padding: 10px 15px; font-size: 1rem;">📄 Resume</a>
-                    <a href="https://www.linkedin.com/in/priyank-khandelwal-3a435a248" target="_blank" class="tag" style="padding: 10px 15px; font-size: 1rem; margin-left: 10px; background-color: #0077b5; color: white;">🔗 LinkedIn</a>
-                    <a href="https://www.youtube.com/@priyankkhandelwal134" target="_blank" class="tag" style="padding: 10px 15px; font-size: 1rem; margin-left: 10px; background-color: #FF0000; color: white;">▶ YouTube</a>
+                <div class="profile-links">
+                    <a href="r1_resume.pdf" target="_blank" rel="noopener noreferrer" class="tag">📄 Resume</a>
+                    <a href="https://www.linkedin.com/in/priyank-khandelwal-3a435a248" target="_blank" rel="noopener noreferrer" class="tag">🔗 LinkedIn</a>
+                    <a href="https://www.youtube.com/@priyankkhandelwal134" target="_blank" rel="noopener noreferrer" class="tag">▶ YouTube</a>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- PROFESSIONAL JOURNEY SECTION -->
-    <section class="expertise-section">
-        <h2 style="text-align: center; display: block;">🚀 Professional & Academic Journey</h2>
+    <section class="expertise-section" id="journey">
+        <h2 >🚀 Professional & Academic Journey</h2>
 
         <div class="tab-container">
             <button class="tab-btn active" onclick="openTab(event, 'academics')">🎓 Academics</button>
@@ -139,7 +153,7 @@
                 <div class="card">
                     <h4>Autonomous Dual-Axis Face-Tracking Gimbal</h4>
                     <p class="subtitle">Raspberry Pi | Python | OpenCV</p>
-                    <a href="https://github.com/hipsterenova/RaspberryPi-Face-Tracking-Gimbal/tree/main" class="tag" target="_blank">GitHub</a>
+                    <a href="https://github.com/hipsterenova/RaspberryPi-Face-Tracking-Gimbal/tree/main" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <p>
                        The system continuously processes a 640x480 live video feed, calculates spatial error coordinates, and mechanically drives two pan/tilt servo motors to keep a dynamic target locked in the center of the frame.
                         <span id="dots-gimbal">...</span>
@@ -154,7 +168,7 @@
                 <div class="card">
                     <h4>Portfolio Website</h4>
                     <p class="subtitle">Web Development</p>
-                    <a href="https://github.com/hipsterenova" class="tag" target="_blank">GitHub</a>
+                    <a href="https://github.com/hipsterenova" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <p>Built a responsive personal portfolio from scratch to master web fundamentals.</p>
                 </div>
 
@@ -174,7 +188,7 @@
                 <div class="card">
                     <h4>Smart Medicine Dispenser</h4>
                     <p class="subtitle">Embedded Systems | LPC2378</p>
-                    <a href="https://github.com/hipsterenova/embedded_project/tree/main" class="tag" target="_blank">GitHub</a>
+                    <a href="https://github.com/hipsterenova/embedded_project/tree/main" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <p>
                         Designed an automated an embedded system-based medicine dispenser with stepper motor, LCD,
                         <span id="dots-med">...</span>
@@ -201,7 +215,7 @@
                 <div class="card">
                     <h4>MIPS-like 32-bit Processor</h4>
                     <p class="subtitle">Computer Architecture</p>
-                    <a href="https://github.com/hipsterenova/Computer_Architecture_project" class="tag" target="_blank">GitHub</a>
+                    <a href="https://github.com/hipsterenova/Computer_Architecture_project" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <p>Designed and Implemented Single cycle 32-bit MIPS like processor in Xilinx Vivado using Verilog HDL.
                         <span id="dots-mips">...</span>
                         <span id="more-mips" style="display: none;">
@@ -226,7 +240,7 @@
                 <div class="card">
                     <h4>Fan Speed Control System</h4>
                     <p class="subtitle">Microprocessor 8086</p>
-                    <a href="https://drive.google.com/drive/folders/1b5ENbjrUxOKXrmV2LRAgMty1AFoZGiDQ?usp=drive_link " class="tag" target="_blank">GitHub</a>
+                    <a href="https://drive.google.com/drive/folders/1b5ENbjrUxOKXrmV2LRAgMty1AFoZGiDQ?usp=drive_link " class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <p>
                         Designed and interfaced a fan speed sensing and controlling system using 8086 Microprocessor.
                         <span id="dots-fan">...</span>
@@ -242,8 +256,8 @@
     </section>
 
     <!-- SKILLS SECTION -->
-    <section class="expertise-section">
-        <h2 style="text-align: center; display: block;">🛠️ Skills & Proficiency</h2>
+    <section class="expertise-section" id="skills">
+        <h2 >🛠️ Skills & Proficiency</h2>
         
         <div class="card-grid">
             
@@ -314,7 +328,7 @@
         <p><strong>Question: What's the name of my sibling?</strong></p>
         <div class="form-group">
             <!-- Fixed typo in style -->
-            <label for="password-input" style="text-align: center; display: block;">Your Answer</label> 
+            <label for="password-input" >Your Answer</label> 
         </div>
         
         <!-- WRAPPER with UNIFIED CLASSES -->
@@ -330,7 +344,7 @@
             <div class="card">
                 <h4>📸 Instagram (Private)</h4>
                 <p>Personal life and travel photos.</p>
-                <a href="https://instagram.com/priyank._.khandelwal" target="_blank" class="tag">Follow Request</a>
+                <a href="https://instagram.com/priyank._.khandelwal" target="_blank" rel="noopener noreferrer" class="tag">Follow Request</a>
             </div>
 
             <div class="card">
@@ -343,8 +357,8 @@
 
     <!-- CONTACT FORM -->
     <section class="expertise-section" id="contact">
-        <h2 style="text-align: center; display: block;">📬 Get In Touch</h2>
-        <p style="text-align: center; color: #000000; margin-bottom: 30px;">
+        <h2 >📬 Get In Touch</h2>
+        <p class="contact-intro">
             Have a project in mind or just want to say hi? Drop me a message!
         </p>
 
@@ -375,14 +389,15 @@
         </form>
     </section>
 
+    </main>
     <footer>
-        <p style="text-align:center; padding: 20px; color: #fff; background: #2c3e50;">© 2025 Priyank. All Rights Reserved.
+        <p >© 2025 Priyank. All Rights Reserved.
             <br><br>
             <!-- REPLACED IMAGE WITH TEXT COUNTER -->
             <span style="font-size: 0.9em; opacity: 0.8;">
                 Visitors: <span id="visit-count" style="font-weight: bold; color: #FFD700;">Loading...</span>
             </span>
-        </ps>
+        </p>
     </footer>
 
     <script src="script.js"></script>

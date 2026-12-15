@@ -71,6 +71,7 @@
                     <p class="subtitle">BITS Pilani | 2025 - 2027</p>
                     <p>CGPA: 9/10</p>
                     <p>Specialized in Embedded Systems and VLSI.</p>
+                    <p>Secured a Day 0 dream offer in the placement drive at Qualcomm.</p>
                 </div>
 
                 <div class="card">
@@ -151,6 +152,20 @@
             <div class="card-grid">
 
                 <div class="card">
+                    <h4>FPGA-Based RNN Accelerator for Human Activity Recognition</h4>
+                    <p class="subtitle">Hardware-Software Co-Design | FPGA | Kria KV260</p>
+                    <a href="https://drive.google.com/drive/u/1/folders/1P0o_4bVvDQ9ixNiO7ZVCBv_Nx9rewl82" class="tag" target="_blank" rel="noopener noreferrer">Drive</a>
+                    <p>
+                        Developed and deployed a compact RNN accelerator on a Xilinx Kria KV260 FPGA for human activity recognition, addressing the challenge of running accurate neural networks on edge devices with limited memory and compute resources.
+                        <span id="dots-har-rnn">...</span>
+                        <span id="more-har-rnn" style="display: none;">
+                            Achieved 93.25% test accuracy with just 20,966 parameters, 27.5&times; fewer than the published FP32 ResLSTM comparison model. The FPGA matched aggregate software accuracy and delivered 169.777 ms per inference, 1.48&times; faster than the project's CPU baseline. Met the 100 MHz timing target while using 5.90% LUTs, 0.88% DSPs and 22.92% BRAM.
+                        </span>
+                        <button onclick="toggleReadMore('har-rnn')" id="btn-har-rnn" class="read-more-btn">more</button>
+                    </p>
+                </div>
+
+                <div class="card">
                     <h4>Autonomous Dual-Axis Face-Tracking Gimbal</h4>
                     <p class="subtitle">Raspberry Pi | Python | OpenCV</p>
                     <a href="https://github.com/hipsterenova/RaspberryPi-Face-Tracking-Gimbal/tree/main" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -209,6 +224,20 @@
                             a Visual Speech Detector (using MediaPipe Face Mesh for ROI localization and motion-based temporal smoothing) and an Audio Voice Activity Detector (VAD) (analyzing Mel Spectrograms). Developed a cascading vision pipeline that reduced false positives (e.g., yawning) by 90% and implemented a multi-face tracking algorithm to identify active speakers in crowded environments with high precision.
                         </span>
                         <button onclick="toggleReadMore('ai')" id="btn-ai" class="read-more-btn">more</button>
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h4>ATOMIC-SCALE: Live Numeric-Scale Switching on FPGA</h4>
+                    <p class="subtitle">Hardware-Software Co-Design | Verilog | Python | Vivado | Kria KV260</p>
+                    <a href="https://github.com/hipsterenova/ATOMIC-SCALE/tree/main/P4_ATOMIC_SCALE" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <p>
+                        Developed a live numeric-scale transition system on the Kria KV260 FPGA to change arithmetic modes during ongoing computation. Addressed the risk of corrupting partial sums when precision changes, preserving numerical correctness without draining or restarting the entire tensor.
+                        <span id="dots-atomic-scale">...</span>
+                        <span id="more-atomic-scale" style="display: none;">
+                            Reduced job-arrival-to-consumer-use latency from 97 to 79 cycles, an 18.6% improvement over immediate old-mode emulation for the tested 48-term dot-product workload; waiting required 207 cycles. Verified 42 hardware cases across 126 jobs with zero mismatches in the captured evidence compared with RTL. A separate diagnostic image passed all 24 physical fault-injection cases. Combined final hardware qualification remains open.
+                        </span>
+                        <button onclick="toggleReadMore('atomic-scale')" id="btn-atomic-scale" class="read-more-btn">more</button>
                     </p>
                 </div>
 
@@ -274,6 +303,11 @@
                     <span class="tag">STM32</span>
                     <span class="tag">LPC2378</span>
                     <span class="tag">Zedboard Zynq 7000 SoC</span>
+                    <span class="tag">Kria KV260 FPGA</span>
+                    <span class="tag">Tcl</span>
+                    <span class="tag">SystemVerilog</span>
+                    <span class="tag">UVM</span>
+                    <span class="tag">PyTorch</span>
                 </div>
             </div>
 
@@ -289,7 +323,9 @@
                     <span class="tag">MATLAB</span>
                     <span class="tag">Simulink</span>
                     <span class="tag">PSpice</span>
-                    <span class="tag">AutoCAD 2D</span>
+                    <span class="tag">Vitis HLS</span>
+                    <span class="tag">Synopsys VCS</span>
+                    <span class="tag">Cadence Modus</span>
                 </div>
             </div>
 
@@ -315,6 +351,8 @@
                     <span class="tag">Electronic Devices</span>
                     <span class="tag">Control Systems</span>
                     <span class="tag">Signals and Communication Systems</span>
+                    <span class="tag">Hardware-Software Co-Design</span>
+                    <span class="tag">Verification of VLSI Circuits</span>
                 </div>
             </div>
 

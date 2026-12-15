@@ -149,9 +149,20 @@
 
         <!-- TAB 3: PROJECTS -->
         <div id="projects" class="tab-content" style="display: none;">
-            <div class="card-grid">
+            <div class="project-filter-bar" hidden>
+                <div class="project-filters" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="project-filter is-selected" data-project-filter="all" data-filter-label="All" aria-pressed="true" aria-controls="project-grid">All <span class="filter-count" aria-hidden="true"></span></button>
+                    <button type="button" class="project-filter" data-project-filter="vlsi" data-filter-label="VLSI" aria-pressed="false" aria-controls="project-grid">VLSI <span class="filter-count" aria-hidden="true"></span></button>
+                    <button type="button" class="project-filter" data-project-filter="fpga" data-filter-label="FPGA" aria-pressed="false" aria-controls="project-grid">FPGA <span class="filter-count" aria-hidden="true"></span></button>
+                    <button type="button" class="project-filter" data-project-filter="embedded" data-filter-label="Embedded Systems" aria-pressed="false" aria-controls="project-grid">Embedded Systems <span class="filter-count" aria-hidden="true"></span></button>
+                    <button type="button" class="project-filter" data-project-filter="ai" data-filter-label="AI / ML" aria-pressed="false" aria-controls="project-grid">AI / ML <span class="filter-count" aria-hidden="true"></span></button>
+                    <button type="button" class="project-filter" data-project-filter="web" data-filter-label="Web Development" aria-pressed="false" aria-controls="project-grid">Web Development <span class="filter-count" aria-hidden="true"></span></button>
+                </div>
+                <p class="project-filter-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            </div>
+            <div class="card-grid" id="project-grid">
 
-                <div class="card">
+                <div class="card" data-categories="fpga embedded ai" data-project-number="01">
                     <h4>FPGA-Based RNN Accelerator for Human Activity Recognition</h4>
                     <p class="subtitle">Hardware-Software Co-Design | FPGA | Kria KV260</p>
                     <a href="https://drive.google.com/drive/u/1/folders/1P0o_4bVvDQ9ixNiO7ZVCBv_Nx9rewl82" class="tag" target="_blank" rel="noopener noreferrer">Drive</a>
@@ -165,7 +176,7 @@
                     </p>
                 </div>
 
-                <div class="card">
+                <div class="card" data-categories="embedded" data-project-number="02">
                     <h4>Autonomous Dual-Axis Face-Tracking Gimbal</h4>
                     <p class="subtitle">Raspberry Pi | Python | OpenCV</p>
                     <a href="https://github.com/hipsterenova/RaspberryPi-Face-Tracking-Gimbal/tree/main" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -180,14 +191,14 @@
                     </p>
                 </div>
                 
-                <div class="card">
+                <div class="card" data-categories="web" data-project-number="03">
                     <h4>Portfolio Website</h4>
                     <p class="subtitle">Web Development</p>
                     <a href="https://github.com/hipsterenova" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <p>Built a responsive personal portfolio from scratch to master web fundamentals.</p>
                 </div>
 
-                <div class="card">
+                <div class="card" data-categories="vlsi" data-project-number="04">
                     <h4>High-Speed 8x8 Modified Booths Multiplier</h4>
                     <p class="subtitle">Digital VLSI Design | Cadence-Virtuoso</p>
                     <p>
@@ -200,7 +211,7 @@
                     </p>
                 </div>
 
-                <div class="card">
+                <div class="card" data-categories="embedded" data-project-number="05">
                     <h4>Smart Medicine Dispenser</h4>
                     <p class="subtitle">Embedded Systems | LPC2378</p>
                     <a href="https://github.com/hipsterenova/embedded_project/tree/main" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -214,7 +225,7 @@
                     </p>
                 </div>
 
-                <div class="card">
+                <div class="card" data-categories="ai" data-project-number="06">
                     <h4>AI Library Silence Monitoring System</h4>
                     <p class="subtitle">Machine Learning | Python</p>
                     <p>
@@ -227,7 +238,7 @@
                     </p>
                 </div>
 
-                <div class="card">
+                <div class="card" data-categories="fpga embedded" data-project-number="07">
                     <h4>ATOMIC-SCALE: Live Numeric-Scale Switching on FPGA</h4>
                     <p class="subtitle">Hardware-Software Co-Design | Verilog | Python | Vivado | Kria KV260</p>
                     <a href="https://github.com/hipsterenova/ATOMIC-SCALE/tree/main/P4_ATOMIC_SCALE" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -241,7 +252,7 @@
                     </p>
                 </div>
 
-                <div class="card">
+                <div class="card" data-categories="vlsi fpga" data-project-number="08">
                     <h4>MIPS-like 32-bit Processor</h4>
                     <p class="subtitle">Computer Architecture</p>
                     <a href="https://github.com/hipsterenova/Computer_Architecture_project" class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -253,7 +264,7 @@
                         <button onclick="toggleReadMore('mips')" id="btn-mips" class="read-more-btn">more</button></p>
                 </div>
 
-                <div class="card">
+                <div class="card" data-categories="fpga embedded" data-project-number="09">
                     <h4>FPGA Morse Code Decoder</h4>
                     <p class="subtitle">Reconfigurable Computing | FPGA</p>
                     <p>
@@ -266,7 +277,7 @@
                     </p>
                 </div>
 
-                <div class="card">
+                <div class="card" data-categories="embedded" data-project-number="10">
                     <h4>Fan Speed Control System</h4>
                     <p class="subtitle">Microprocessor 8086</p>
                     <a href="https://drive.google.com/drive/folders/1b5ENbjrUxOKXrmV2LRAgMty1AFoZGiDQ?usp=drive_link " class="tag" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -382,7 +393,7 @@
             <div class="card">
                 <h4>📸 Instagram (Private)</h4>
                 <p>Personal life and travel photos.</p>
-                <a href="https://instagram.com/priyank._.khandelwal" target="_blank" rel="noopener noreferrer" class="tag">Follow Request</a>
+                <a href="https://www.instagram.com/priyank_yaad_h/" target="_blank" rel="noopener noreferrer" class="tag">Follow Request</a>
             </div>
 
             <div class="card">
@@ -439,5 +450,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="project-filters.js"></script>
 </body>
 </html>

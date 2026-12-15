@@ -117,3 +117,15 @@ footer{border-top:1px solid var(--line);max-width:var(--max);width:calc(100% - 9
 .styled-input:focus { box-shadow: 0 0 0 4px #d4ed8710; }
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Category filters are scoped to projects, with progressive enhancement. */
+#projects .project-filter-bar[hidden], #projects .card[hidden] { display: none !important; }
+.project-filter-bar { margin: 0 0 24px; }
+.project-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.project-filter { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 9px 15px; border: 1px solid var(--line); border-radius: 5px; background: transparent; color: var(--muted); font-size: 12px; font-weight: 550; cursor: pointer; transition: color .2s, background .2s, border-color .2s; }
+.project-filter:hover { color: var(--text); border-color: #748451; background: var(--panel); }
+.project-filter.is-selected { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.filter-count { display: inline-flex; align-items: center; justify-content: center; min-width: 21px; padding: 0 5px; border: 1px solid currentColor; border-radius: 4px; font: 10px/18px Consolas, monospace; }
+.project-filter-status { margin: 14px 0 0; color: var(--muted); font: 11px/1.7 Consolas, monospace; }
+#projects .card::before { content: attr(data-project-number) ' /'; counter-increment: none; }
+@media (max-width: 700px) { .project-filters { gap: 7px; } .project-filter { padding: 8px 11px; font-size: 11px; gap: 7px; } }
